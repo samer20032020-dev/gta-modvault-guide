@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GTA ModVault (AuraMod Agent) — الدليل الشامل لمدير مودات جراند 5</title>
+  <meta name="description" content="شرح كامل ومصور لبرنامج GTA ModVault (AuraMod Agent): تثبيت مودات جراند 5 بضغطة زر مع وضع الأونلاين الآمن 100% وحماية BattlEye بدون باند." />
+  <meta property="og:title" content="GTA ModVault (AuraMod Agent) — مدير مودات جراند 5 الآمن للأونلاين" />
+  <meta property="og:description" content="ثبّت مودات سوبرمان، أجنحة الطيران، باتمان، سبايدرمان، ومنيو بضغطة زر، ونظّف اللعبة 100% لدخول الأونلاين بدون أي خطر حظر." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="./assets/hero-banner.jpg" />
+  <meta name="theme-color" content="#070a12" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="GTA ModVault">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+            <path d="M2 17l10 5 10-5"/>
+            <path d="M2 12l10 5 10-5"/>
+          </svg>
+        </span>
+        <span class="brand-text">GTA <span class="brand-accent">ModVault</span></span>
+        <span class="version-pill">v1.0</span>
+      </a>
+
+      <nav class="main-nav" aria-label="التنقل الرئيسي">
+        <a href="#modes" data-i18n="navModes">الأوضاع والحماية</a>
+        <a href="#gallery" data-i18n="navGallery">صور البرنامج</a>
+        <a href="#mods" data-i18n="navMods">المودات والأزرار</a>
+        <a href="#steps" data-i18n="navSteps">طريقة الاستخدام</a>
+        <a href="#faq" data-i18n="navFaq">الأسئلة الشائعة</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="langToggle" class="btn-ghost" aria-label="Switch Language">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+          </svg>
+          <span id="langToggleText">English</span>
+        </button>
+        <button type="button" id="headerShareBtn" class="btn-share">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
+            <path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/>
+          </svg>
+          <span data-i18n="shareBtn">مشاركة الموقع</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-backdrop" aria-hidden="true">
+        <img src="./assets/hero-banner.jpg" alt="" fetchpriority="high" />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <div class="status-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-i18n="heroBadge">حماية BattlEye للأونلاين 100% — نظام Zero-Trace</span>
+          </div>
+          <h1 data-i18n="heroTitle">مدير مودات جراند 5 الذكي — ركّب أي مود بضغطة زر وادخل الأونلاين بأمان تام</h1>
+          <p class="hero-lead" data-i18n="heroLead">
+            برنامج <strong>AuraMod Agent (GTA ModVault)</strong> يكتشف مجلد لعبتك تلقائياً، يحقن مودات الخوارق والسيارات والسكربتات بدون أي تعديل يدوي، ويسحب جميع الملفات بضغطة واحدة لتعود لعبتك أصلية 100% قبل دخول GTA Online.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#gallery" class="btn-primary" data-i18n="heroCtaGallery">تصفح صور البرنامج الكاملة</a>
+            <a href="#modes" class="btn-secondary" data-i18n="heroCtaModes">كيف يحمي حسابك من الباند؟</a>
+          </div>
+
+          <dl class="hero-facts">
+            <div>
+              <dt data-i18n="fact1Label">حماية الأونلاين</dt>
+              <dd data-i18n="fact1Val">صفر ملفات متبقية (Zero-Trace)</dd>
+            </div>
+            <div>
+              <dt data-i18n="fact2Label">المشغلات المدعومة</dt>
+              <dd>Steam • Epic • Rockstar</dd>
+            </div>
+            <div>
+              <dt data-i18n="fact3Label">اللغات والنظام</dt>
+              <dd data-i18n="fact3Val">عربي / إنجليزي — Windows</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Real App Window Preview -->
+        <figure class="app-window-frame">
+          <div class="window-chrome" aria-hidden="true">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="window-title">AuraMod Agent — GTA ModVault v1.0</span>
+          </div>
+          <button type="button" class="zoom-trigger" data-lightbox-index="0" aria-label="تكبير صورة الواجهة الرئيسية">
+            <img src="./assets/screen-main-modded.png" alt="الواجهة الرئيسية لبرنامج GTA ModVault في وضع المودات" />
+            <span class="zoom-hint" data-i18n="zoomHint">اضغط للتكبير</span>
+          </button>
+          <figcaption data-i18n="heroFigcaption">
+            لقطة حقيقية من الواجهة الرئيسية لبرنامج AuraMod Agent — التبديل بين وضع الأونلاين الآمن ووضع القصة والمودات، مع صندوق الحقن التلقائي الذكي.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Interactive Dual-Mode Showcase (Online Safe vs Modded Story) -->
+    <section id="modes" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="modesTitle">وضعان رئيسيان بضغطة زر واحدة</h2>
+          <p data-i18n="modesSub">لا حاجة لنسختين من اللعبة ولا حذف يدوي للملفات — بدّل بين اللعب الأونلاين الآمن وطور القصة بالمودات في ثوانٍ.</p>
+        </div>
+
+        <div class="mode-switcher" role="tablist" aria-label="تبديل عرض الأوضاع">
+          <button type="button" class="mode-tab is-active" role="tab" aria-selected="true" data-mode="online" data-i18n="tabOnline">
+            🛡️ وضع الأونلاين الآمن (100% Clean)
+          </button>
+          <button type="button" class="mode-tab" role="tab" aria-selected="false" data-mode="story" data-i18n="tabStory">
+            ⚡ وضع المودات والقصة (Modded Story)
+          </button>
+        </div>
+
+        <div class="mode-panel" id="modePanelOnline">
+          <div class="mode-info">
+            <span class="pill emerald" data-i18n="onlinePill">آمن لمضاد الغش BattlEye</span>
+            <h3 data-i18n="onlineHeading">تنظيف الطوارئ الشامل (PANIC ZERO-TRACE)</h3>
+            <p data-i18n="onlineDesc">
+              عند الضغط على زر <strong>«سحب وتنظيف كل المودات»</strong>، يقوم المحرك فوراً بنقل وحفظ كل ملفات المودات والسكربتات إلى خزينة آمنة داخل جهازك، ثم يفحص مجلد اللعبة مقابل القائمة البيضاء الرسمية لروكستار.
+            </p>
+            <ul class="check-list emerald-list">
+              <li data-i18n="onlinePoint1">إزالة فورية لملفات <code>dinput8.dll</code> و <code>ScriptHookV.dll</code> وجميع إضافات <code>*.asi</code>.</li>
+              <li data-i18n="onlinePoint2">تنظيف مجلدات <code>scripts/</code> و <code>mods/</code> مع حفظ نسخة احتياطية آمنة في <code>%APPDATA%/AuraModAgent/Stash/</code>.</li>
+              <li data-i18n="onlinePoint3">التحقق التلقائي قبل فتح GTA Online بحيث تبقى ملفات اللعبة الأصلية فقط (<code>GTA5.exe</code>، <code>common.rpf</code>، <code>BattlEye/</code>).</li>
+            </ul>
+          </div>
+          <div class="mode-visuals">
+            <button type="button" class="zoom-trigger frame-card" data-lightbox-index="1">
+              <img src="./assets/screen-online-clean.png" alt="لقطة حقيقية لواجهة البرنامج بعد التنظيف الكامل للأونلاين" loading="lazy" />
+              <span class="frame-caption" data-i18n="onlineImgCap">الواجهة الحقيقية بعد التنظيف: الشارة الخضراء «أونلاين آمن 100%» وزر تشغيل أونلاين مفعّل</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="mode-panel is-hidden" id="modePanelStory">
+          <div class="mode-info">
+            <span class="pill violet" data-i18n="storyPill">حقن ذري سريع وآمن</span>
+            <h3 data-i18n="storyHeading">إرجاع كافة المودات وتشغيل القصة فوراً</h3>
+            <p data-i18n="storyDesc">
+              عندما تريد العودة لطور القصة والاستمتاع بالمودات، اضغط <strong>«إرجاع كافة المودات»</strong> ليقوم البرنامج بإعادة حقن جميع بدلاتك، سياراتك، وقوائمك مع التأكد من وجود كل المكتبات المطلوبة تلقائياً.
+            </p>
+            <ul class="check-list violet-list">
+              <li data-i18n="storyPoint1">يدعم طريقتين للحقن: <strong>Atomic Direct Copy</strong> (نسخ مباشر بدون صلاحيات مسؤول) أو <strong>NTFS Fast Symlinks</strong> (بدون استهلاك مساحة إضافية).</li>
+              <li data-i18n="storyPoint2">نظام تراجع تلقائي (Rollback) في حال حدوث أي خطأ أثناء الحقن لمنع تلف ملفات اللعبة.</li>
+              <li data-i18n="storyPoint3">تشغيل مباشر لطور القصة مع فحص التعارضات بين مودات الجرافيكس والسكربتات.</li>
+            </ul>
+          </div>
+          <div class="mode-visuals">
+            <button type="button" class="zoom-trigger frame-card" data-lightbox-index="0">
+              <img src="./assets/screen-main-modded.png" alt="لقطة حقيقية لواجهة البرنامج في وضع المودات النشطة" loading="lazy" />
+              <span class="frame-caption" data-i18n="storyImgCap">الواجهة الحقيقية في وضع المودات: عرض عدد المودات المفعّلة وزر تشغيل القصة الفوري</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Zero-Trace Concept Banner -->
+        <div class="architecture-strip">
+          <div class="arch-image">
+            <button type="button" class="zoom-trigger" data-lightbox-index="6">
+              <img src="./assets/zero-trace-shield.jpg" alt="تصور بصري لعزل خزينة المودات عن ملفات GTA Online الأصلية" loading="lazy" />
+            </button>
+          </div>
+          <div class="arch-text">
+            <h3 data-i18n="archTitle">كيف يعمل نظام العزل الذكي (Vanilla Whitelist)؟</h3>
+            <p data-i18n="archDesc">
+              يحتوي البرنامج على قائمة بيضاء مشفرة وثابتة لجميع ملفات Grand Theft Auto V الأصلية (من <code>GTA5.exe</code> و <code>PlayGTAV.exe</code> وحتى أرشيفات <code>x64a.rpf</code> إلى <code>x64w.rpf</code> ومجلد <code>BattlEye/</code>). أي ملف خارج هذه القائمة يُكتشف فوراً ويُعزل في الخزينة بضغطة زر.
+            </p>
+            <div class="arch-pills">
+              <span>Registry Auto-Detect</span>
+              <span>Steam VDF Parser</span>
+              <span>Safe Stash Backup</span>
+              <span>1-Click Auto-Fix</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Screenshots Gallery -->
+    <section id="gallery" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="galleryTitle">معرض صور البرنامج الكامل</h2>
+          <p data-i18n="gallerySub">اضغط على أي صورة لفتحها بحجم الشاشة الكامل والتنقل بين جميع شاشات البرنامج الحقيقية.</p>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <!-- Populated cleanly with semantic HTML so it works even before JS -->
+          <figure class="gallery-item gallery-wide">
+            <button type="button" class="zoom-trigger" data-lightbox-index="0">
+              <img src="./assets/screen-main-modded.png" alt="الواجهة الرئيسية - وضع المودات والقصة" loading="lazy" />
+            </button>
+            <figcaption>
+              <strong data-i18n="gal0Title">1. الواجهة الرئيسية (وضع المودات النشطة)</strong>
+              <span data-i18n="gal0Desc">تعرض حالة اللعبة، بطاقتي الأونلاين والقصة، وصندوق الحقن التلقائي الذكي مع أزرار الاختصارات السريعة.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button type="button" class="zoom-trigger" data-lightbox-index="1">
+              <img src="./assets/screen-online-clean.png" alt="الواجهة الرئيسية - وضع الأونلاين الآمن 100%" loading="lazy" />
+            </button>
+            <figcaption>
+              <strong data-i18n="gal1Title">2. وضع الأونلاين الآمن 100%</strong>
+              <span data-i18n="gal1Desc">بعد تنظيف الطوارئ تتحول الشارة إلى اللون الأخضر ويتفعل زر «تشغيل أونلاين» بأمان كامل.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button type="button" class="zoom-trigger" data-lightbox-index="2">
+              <img src="./assets/screen-variants.png" alt="نافذة اختيار أشكال وإصدارات المودات" loading="lazy" />
+            </button>
+            <figcaption>
+              <strong data-i18n="gal2Title">3. اختيار أشكال المودات (Smart Variants)</strong>
+              <span data-i18n="gal2Desc">عند كتابة «مود أجنحة» أو «سوبرمان» يعرض لك الوكيل الذكي كل الأشكال بالصور والمميزات وأزرار التشغيل.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button type="button" class="zoom-trigger" data-lightbox-index="3">
+              <img src="./assets/screen-settings.png" alt="نافذة الإعدادات المتقدمة واكتشاف مجلد اللعبة" loading="lazy" />
+            </button>
+            <figcaption>
+              <strong data-i18n="gal3Title">4. الإعدادات والفحص الذكي وسجل العمليات</strong>
+              <span data-i18n="gal3Desc">تضم 5 تبويبات: مجلد اللعبة، المودات المثبتة، حماية الأونلاين، التشخيص التلقائي، وسجل العمليات.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button type="button" class="zoom-trigger" data-lightbox-index="4">
+              <img src="./assets/screen-main-en.png" alt="الواجهة الإنجليزية الكاملة للبرنامج" loading="lazy" />
+            </button>
+            <figcaption>
+              <strong data-i18n="gal4Title">5. دعم كامل للغتين العربية والإنجليزية</strong>
+              <span data-i18n="gal4Desc">تبديل فوري بضغطة زر بين الواجهة العربية (RTL) والإنجليزية (LTR) بدون إعادة تشغيل البرنامج.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Autonomous AI Mod Injector & Built-in Mods Catalog -->
+    <section id="mods" class="section">
+      <div class="container">
+        <div class="ai-showcase-banner">
+          <div class="ai-showcase-copy">
+            <span class="pill cyan" data-i18n="aiPill">100% تلقائي — بدون تحميل يدوي</span>
+            <h2 data-i18n="aiTitle">الوكيل الذكي لتثبيت المودات بضغطة زر</h2>
+            <p data-i18n="aiDesc">
+              اكتب اسم أي مود بالعربية أو الإنجليزية (مثل: «سوبرمان»، «أجنحة»، «مشي على ماء»، «باتمان»، «منيو»، «زومبي»). يقوم الوكيل الذكي بعرض الأشكال المتاحة، فحص المتطلبات (مثل ScriptHookV)، حقن الملفات تلقائياً، وإظهار بطاقة أزرار التحكم داخل اللعبة.
+            </p>
+          </div>
+          <div class="ai-showcase-art">
+            <button type="button" class="zoom-trigger" data-lightbox-index="7">
+              <img src="./assets/superpowers-showcase.jpg" alt="استعراض مود أجنحة فالكون النفاثة في سماء لوس سانتوس" loading="lazy" />
+            </button>
+          </div>
+        </div>
+
+        <!-- Filterable Mods & Hotkeys Catalog -->
+        <div class="mods-filter-bar" role="tablist" aria-label="تصفية المودات">
+          <button type="button" class="filter-chip is-active" data-filter="all" data-i18n="catAll">الكل</button>
+          <button type="button" class="filter-chip" data-filter="wings" data-i18n="catWings">🦅 أجنحة وطيران</button>
+          <button type="button" class="filter-chip" data-filter="heroes" data-i18n="catHeroes">🦸‍♂️ أبطال خارقون</button>
+          <button type="button" class="filter-chip" data-filter="water" data-i18n="catWater">🌊 المشي والقيادة على الماء</button>
+          <button type="button" class="filter-chip" data-filter="gameplay" data-i18n="catGameplay">📋 منيو وزومبي</button>
+        </div>
+
+        <div class="mods-grid" id="modsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Step-by-step Usage Guide -->
+    <section id="steps" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="stepsTitle">كيف تستخدم البرنامج في 4 خطوات بسيطة</h2>
+          <p data-i18n="stepsSub">مصمم ليكون واضحاً وسريعاً حتى لو كانت هذه أول مرة تركّب فيها مودات في جراند 5.</p>
+        </div>
+
+        <ol class="steps-list">
+          <li>
+            <span class="step-num">01</span>
+            <h3 data-i18n="step1Title">تشغيل البرنامج واكتشاف اللعبة تلقائياً</h3>
+            <p data-i18n="step1Desc">افتح <code>AuraMod Agent.exe</code>. يقوم البرنامج تلقائياً بفحص سجل ويندوز (Steam و Epic و Rockstar) لتحديد مجلد GTA V، أو يمكنك اختياره يدوياً من الإعدادات.</p>
+          </li>
+          <li>
+            <span class="step-num">02</span>
+            <h3 data-i18n="step2Title">اختر المود أو اكتب اسمه للوكيل الذكي</h3>
+            <p data-i18n="step2Desc">اضغط على أحد الأمثلة السريعة أو اكتب اسم المود المطلوب، اختر الشكل الذي يعجبك من نافذة الأشكال، وسيتم الحقن وتجهيز المتطلبات تلقائياً.</p>
+          </li>
+          <li>
+            <span class="step-num">03</span>
+            <h3 data-i18n="step3Title">العب طور القصة واستمتع بالخوارق</h3>
+            <p data-i18n="step3Desc">اضغط «تشغيل القصة» واستخدم أزرار التحكم التي يعرضها لك البرنامج (مثل <code>J</code> للأجنحة أو <code>Ctrl + N</code> للبدلات أو <code>F8</code> لمنيو).</p>
+          </li>
+          <li>
+            <span class="step-num">04</span>
+            <h3 data-i18n="step4Title">تنظيف فوري قبل دخول GTA Online</h3>
+            <p data-i18n="step4Desc">قبل اللعب أونلاين، اضغط «سحب وتنظيف كل المودات». بمجرد ظهور الشارة الخضراء «أونلاين آمن 100%»، اضغط «تشغيل أونلاين» والعب بأمان تام.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section">
+      <div class="container faq-container">
+        <div class="section-head">
+          <h2 data-i18n="faqTitle">الأسئلة الشائعة</h2>
+        </div>
+
+        <div class="faq-list">
+          <details open>
+            <summary data-i18n="faq1Q">هل يسبب البرنامج حظر (باند) في GTA Online؟</summary>
+            <p data-i18n="faq1A">لا. عند استخدام زر «سحب وتنظيف كل المودات»، يزيل البرنامج كافة ملفات الـ DLL والـ ASI والسكربتات ويطابق مجلد اللعبة مع القائمة البيضاء الرسمية قبل السماح بفتح الأونلاين، مما يحمي حسابك من مضاد الغش BattlEye.</p>
+          </details>
+          <details>
+            <summary data-i18n="faq2Q">هل أحتاج لتثبيت ScriptHookV أو ملفات إضافية يدوياً؟</summary>
+            <p data-i18n="faq2A">لا أبداً. يحتوي البرنامج على محلل متطلبات ذكي (Dependency Resolver) يكتشف تلقائياً ما يحتاجه كل مود ويحقن المتطلبات تلقائياً دون تدخل يدوي منك.</p>
+          </details>
+          <details>
+            <summary data-i18n="faq3Q">هل تُحذف موداتي نهائياً عندما أنظف اللعبة للأونلاين؟</summary>
+            <p data-i18n="faq3A">لا، المودات تُنقل إلى خزينة آمنة داخل جهازك (Stash). في أي وقت تريد العودة لطور القصة، ضغطة واحدة على «إرجاع كافة المودات» تعيد كل شيء كما كان.</p>
+          </details>
+          <details>
+            <summary data-i18n="faq4Q">ما هي نسخ GTA V المدعومة؟</summary>
+            <p data-i18n="faq4A">يدعم البرنامج جميع النسخ الأصلية على نظام Windows: متجر Steam، متجر Epic Games، ومشغل Rockstar Games Launcher.</p>
+          </details>
+        </div>
+
+        <!-- Public Sharing Box -->
+        <div class="share-card" id="share">
+          <div class="share-card-text">
+            <h3 data-i18n="shareCardTitle">شارك الدليل مع أصدقائك</h3>
+            <p data-i18n="shareCardDesc">هذا الموقع منشور على الإنترنت ويعمل من أي جهاز وأي شبكة — انسخ الرابط أو أرسله مباشرة عبر واتساب وتيليجرام.</p>
+          </div>
+          <div class="share-card-actions">
+            <button type="button" id="copyLinkBtn" class="btn-primary" data-i18n="copyLinkBtn">نسخ رابط الموقع</button>
+            <a id="whatsappShareBtn" class="btn-whatsapp" target="_blank" rel="noopener noreferrer" data-i18n="whatsappBtn">مشاركة عبر واتساب</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footerCopy">GTA ModVault (AuraMod Agent) — محرك إدارة مودات جراند 5 وحماية الأونلاين الشاملة.</p>
+      <p class="footer-note" data-i18n="footerNote">مخصص لطور القصة فقط — التزم دائماً بوضع التنظيف الشامل قبل دخول GTA Online.</p>
+    </div>
+  </footer>
+
+  <!-- Native HTML Dialog Lightbox -->
+  <dialog id="lightboxDialog" class="lightbox" aria-label="عرض الصورة بالحجم الكامل">
+    <div class="lightbox-inner">
+      <div class="lightbox-top">
+        <span id="lightboxCounter" class="lightbox-counter">1 / 8</span>
+        <button type="button" id="lightboxClose" class="lightbox-close" aria-label="إغلاق">✕</button>
+      </div>
+      <div class="lightbox-stage">
+        <button type="button" id="lightboxPrev" class="lightbox-nav prev" aria-label="الصورة السابقة">‹</button>
+        <img id="lightboxImg" src="" alt="" />
+        <button type="button" id="lightboxNext" class="lightbox-nav next" aria-label="الصورة التالية">›</button>
+      </div>
+      <div class="lightbox-caption">
+        <strong id="lightboxTitle"></strong>
+        <p id="lightboxDesc"></p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
